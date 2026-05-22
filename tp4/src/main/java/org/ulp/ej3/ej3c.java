@@ -1,4 +1,4 @@
-package org.ulp;
+package org.ulp.ej3;
 
 class Persona {
     private String nombre;

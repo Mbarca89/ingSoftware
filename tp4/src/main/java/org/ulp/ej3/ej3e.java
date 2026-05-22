@@ -1,4 +1,4 @@
-package org.ulp;
+package org.ulp.ej3;
 
 
 import java.util.List;

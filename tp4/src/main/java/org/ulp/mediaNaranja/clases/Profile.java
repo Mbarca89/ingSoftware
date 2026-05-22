@@ -2,18 +2,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package org.ulp;
+package org.ulp.mediaNaranja.clases;
+
+import org.ulp.mediaNaranja.enums.Level;
 
 /**
  *
  * @author kamil
  */
-
-enum Level{
-    Bajo,
-    Medio,
-    Alto
-}
 
 public class Profile {
     private double estatura;
@@ -42,4 +38,7 @@ public class Profile {
         this.extrovertido = extrovertido;
         this.aficiones = aficiones;
     }
+
+    public void calcularAfinidad(){}
+    public void actualizarPerfil(Profile profile){}
 }

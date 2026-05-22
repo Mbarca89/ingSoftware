@@ -2,28 +2,16 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package org.ulp;
+package org.ulp.mediaNaranja.clases;
+
+import org.ulp.mediaNaranja.enums.ECivil;
+import org.ulp.mediaNaranja.enums.Level;
 
 /**
- *
  * @author kamil
  */
-
-enum ECivil{
-    Soltero,
-    Casado,
-    Divorciado,
-    Viudo
-}
-
-enum Level{
-    Bajo,
-    Medio,
-    Alto
-}
-
 public class Prefer {
-        private ECivil estadoCivilDeseado;
+    private ECivil estadoCivilDeseado;
     private int edadMin;
     private int edadMax;
     private boolean aceptaHijos;
@@ -35,13 +23,13 @@ public class Prefer {
     private Level companerismoDeseado;
     private Level alegreDeseado;
     private String aficiones;
-        private Single single;
+    private Single single;
 
     public Prefer() {
     }
 
     public Prefer(ECivil estadoCivilDeseado, int edadMin, int edadMax, boolean aceptaHijos, String sexoPreferido, double alturaMin, double alturaMax, Level nivelCulturaMin, Level cariniosoDeseado, Level companerismoDeseado, Level alegreDeseado, String aficiones) {
-            this.estadoCivilDeseado = estadoCivilDeseado;
+        this.estadoCivilDeseado = estadoCivilDeseado;
         this.edadMin = edadMin;
         this.edadMax = edadMax;
         this.aceptaHijos = aceptaHijos;
@@ -54,4 +42,8 @@ public class Prefer {
         this.alegreDeseado = alegreDeseado;
         this.aficiones = aficiones;
     }
+
+    public void calcularCompatibilidad() {}
+
+    public void modificarPreferencias() {}
 }

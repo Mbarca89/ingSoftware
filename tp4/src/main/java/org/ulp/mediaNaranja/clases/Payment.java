@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package org.ulp;
+package org.ulp.mediaNaranja.clases;
 
 import java.util.Date;
 
@@ -26,4 +26,8 @@ public class Payment {
         this.single = single;
         this.tarjetaCred = tarjetaCred;
     }
+
+    public void generarCobro() {}
+
+    public void registrarPago() {}
 }

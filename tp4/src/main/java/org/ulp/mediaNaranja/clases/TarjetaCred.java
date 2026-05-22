@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package org.ulp;
+package org.ulp.mediaNaranja.clases;
 
 import java.util.Date; // o es mejor import java.sql.Date???
 
