@@ -7,6 +7,7 @@ package org.ulp.mediaNaranja.clases;
 import org.ulp.mediaNaranja.enums.ECivil;
 
 import java.util.List;
+import java.util.Scanner;
 
 /**
  * @author kamil
@@ -49,7 +50,13 @@ public class Single {
         this.usuario = usuario;
         this.password = password;
     }
-
+    
+    
+    //METODOS
+    public void registrarse() {}
+    
+    public void iniciarSesion(){}
+    
     public void updateProfile(Profile profile) {
         this.profile = profile;
     }
@@ -66,18 +73,13 @@ public class Single {
         pagos.add(payment);
     }
 
-    public void registrarse() {
-    }
-
     public void darseDeBaja() {
         this.activoBusqueda = false;
     }
 
-    public void modificarDatos() {
-    }
+    public void modificarDatos() {}
 
-    public void abrirVideoChat() {
-    }
+    public void abrirVideoChat() {}
 
 }
 

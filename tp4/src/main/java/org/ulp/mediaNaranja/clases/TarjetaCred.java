@@ -27,4 +27,6 @@ public class TarjetaCred {
         this.banco = banco;
         this.codigoSeguridad = codigoSeguridad;
     }
+    
+    public void validarTarjeta(){}
 }
